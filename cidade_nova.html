@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html>
+	<head>
+
+	<title>Denúncias Urbanas Itajaí</title>
+	<meta charset="utf-8">
+
+
+	<!-- Estilo customizado -->
+	<link rel="stylesheet" type="text/css" href="CSS/estilo_denuncia.css">
+ 
+	</head>
+
+	<body class="cidade_nova">
+
+		<div id="container"> <!-- início container -->
+			<button id="btn-denuncia">Nova denúncia</button>
+			<div id="topo" >
+				<h1 class="logo"  >Denúncias</h1>
+				<h1 class="logo1" >Urbanas</h1>
+				<h5 style="color: #fff; margin-top: 5px;">Ajude a melhorar a nossa cidade denunciando problemas de forma rápida e fácil </h5>
+				<ul style="margin-top: 12px;" id="navegacao">
+					<strong>
+						<li><a id="index" 		href="index_denuncia.html"		>Início</a></li>
+						<li><a id="sao_vicente" href="sao_vicente.html"	>São Vicente</a></li>
+						<li><a id="sao_joao" 	href="sao_joao.html"	>São João</a></li>
+						<li><a id="centro" 		href="centro.html"		>Centro</a></li>
+						<li><a id="cidade_nova" href="cidade_nova.html"	>Cidade Nova</a></li>
+						<li><a id="fazenda" 	href="fazenda.html"	>Fazenda</a></li>
+						<li><a id="outros" 		href="outros.html"		>outros</a></li>
+					</strong>
+				</ul><!-- inicio topo -->
+			</div> <!-- Fim topo -->
+			<div id="conteudo"> <!-- inicio conteudo -->
+
+				 <div id="primario"> <!-- inicio primario -->
+
+				 	<div class="caixa">
+				 		<div class="caixa-conteudo1">
+				 			<h2 class="clasificacaoEmAnalise">Em análise</h2>
+				 			<h2 class="h2">Alagamento</h2>
+				 			<p>&#128204; Rua francisco Molleri - Cidade nova</p>
+				 			<p>Data: 20/03/2026</p>
+				 			<img src="imagens/alagamento.png">
+				 		</div>
+				 	</div>
+
+				 </div> <!-- Fim primario -->
+				 <div id="secundario"> <!-- inicio secundario -->
+
+				 
+
+				 </div> <!-- Fim secundario -->
+				 <div id="lateral"> <!-- inicio lateral --> 
+
+				 	<div class="caixa">
+				 	<h2>Tipos mais comuns</h2>
+
+				 	<div class="caixa-conteudo1">
+				 		<p><span style="color: #9DED3E">&#9679;</span> Buracos na via</p>
+				 		<p><span style="color: #9DED3E">&#9679;</span> Lixo irregular</p>
+				 		<p><span style="color: #9DED3E">&#9679;</span> iluminação pública</p>
+				 		<p><span style="color: #9DED3E">&#9679;</span> Esgoto</p>
+				 		<p><span style="color: #9DED3E">&#9679;</span> Segurança</p>
+				 		<p><span style="color: #9DED3E">&#9679;</span> Vandalismo</p><br>
+				 		<a style="text-decoration: none; color: #095BAD;" href="https://www.google.com/search?q=todos+os+tipos+de+denuncias+urbanas&rlz=1C1GCEA_enBR1135BR1135&oq=todos+os+tipos+de+denuncias+urbanas&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigATIHCAIQIRigAdIBCjEyODg3ajBqMTWoAgiwAgHxBdlh9gkinD_S&sourceid=chrome&ie=UTF-8"> Veja todos os tipos </a><br><br>
+				 		<a style="text-decoration: none; color: #095BAD;" href="https://www.google.com/search?q=porque+denunciar+problemas+urbanos&rlz=1C1GCEA_enBR1135BR1135&oq=porque+denunciar+problemas+urbanos&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigATIHCAIQIRigATIHCAMQIRifBTIHCAQQIRifBTIHCAUQIRifBTIHCAYQIRifBTIHCAcQIRifBTIHCAgQIRifBTIHCAkQIRifBdIBCjY0NTUyajBqMTWoAgiwAgHxBYBp50PvYl0R&sourceid=chrome&ie=UTF-8"> Porque denunciar problemas urbanos? </a>
+				 	</div>
+				 	<div class="caixa-conteudo2">
+				 		<h2 style="margin-top: 10px;">Contatos</h2>
+				 		<p>Seu contato pode melhorar a cidade!</p><br>
+				 		<a style="text-decoration: none; color: #095BAD;" href="index_denuncia.html"> contato&copy;suacidade.gov.br </a>
+				 		<a style="text-decoration: none; color: #095BAD; font-size: 0.7em;" href="index_denuncia.html"> Prefeitura: Tel. (47) 99999-0000 </a><br>
+				 		<a style="text-decoration: none; color: #095BAD; font-size: 0.7em;" href="index_denuncia.html"> Policia: 190 </a><br>
+				 		<a style="text-decoration: none; color: #095BAD; font-size: 0.7em;" href="index_denuncia.html"> Bombeiros: 193 </a>
+
+				 		
+				 	</div>
+
+				 </div> <!-- Fim lateral -->
+
+			</div> <!-- Fim conteudo -->
+
+
+
+		</div> <!-- Fim container -->
+		<div id="container-rodape" style="clear: both;">
+		<div id="rodape">&copy; Copyright 2000- 2026 Dunúncias Urbanas Itajaí</div>
+		</div>
+
+		<!-- Script da página de casdatro de dununcia -->
+		<div id="modal-overlay">
+
+<div id="modal">
+
+<span id="fechar-modal">&times;</span>
+
+<h2 class="h2modal">Nova denúncia</h2>
+
+<form id="form-denuncia">
+
+<label>Tipo do problema:</label>
+<span class="erro" id="erro-tipo"></span>
+<input type="text" id="tipo">
+
+<label>Endereço:</label>
+<span class="erro" id="erro-endereco"></span>
+<input type="text" id="endereco">
+
+<label>Adicionar imagem:</label>
+<span class="erro" id="erro-imagem"></span>
+<label class="upload-box" for="imagem">
+📷 Clique para adicionar uma imagem
+</label>
+
+<input 
+type="file" 
+id="imagem" 
+accept="image/*"
+hidden
+>
+
+<button type="submit"><strong>Enviar denúncia</strong></button>
+
+</form>
+
+</div>
+
+</div>
+
+
+<!-- SCRIPT MODAL -->
+
+<script>
+
+const dataAtual = new Date().toLocaleDateString("pt-BR");
+const botao = document.getElementById("btn-denuncia");
+const modal = document.getElementById("modal-overlay");
+const fechar = document.getElementById("fechar-modal");
+const ruasValidas = [
+
+"Rua Celso Ramos",
+"Rua Indaial",
+"Rua Francisco Molleri",
+"Av. Campos Novos",
+"Rua Cônego Tomás Fontes",
+"Av. Nilo Bittencourt",
+"Rua Irene Bonanomi da Silva"
+
+];
+
+botao.onclick = function() {
+    modal.style.display = "flex";
+}
+
+fechar.onclick = function() {
+    modal.style.display = "none";
+}
+
+window.onclick = function(event) {
+    if (event.target == modal) {
+        modal.style.display = "none";
+    }
+}
+
+const form = document.getElementById("form-denuncia");
+
+form.addEventListener("submit", function(event) {
+
+event.preventDefault();
+
+let valido = true;
+
+// Pegando valores
+
+const tipo = document.getElementById("tipo").value.trim();
+const endereco = document.getElementById("endereco").value.trim();
+// Pegando spans de erro
+
+const erroTipo = document.getElementById("erro-tipo");
+const erroEndereco = document.getElementById("erro-endereco");
+
+// Limpando erros
+
+erroTipo.textContent = "";
+erroEndereco.textContent = "";
+
+// Validação tipo
+
+if (tipo === "") {
+
+erroTipo.textContent = "Informe o tipo do problema";
+valido = false;
+
+}
+
+// Validação endereço vazio
+
+if (endereco === "") {
+
+erroEndereco.textContent = "Informe o endereço";
+valido = false;
+
+}
+
+// Verificar se rua existe
+
+if (endereco !== "") {
+
+if (!ruasValidas.includes(endereco)) {
+
+erroEndereco.textContent = "Rua não encontrada. Verifique a escrita.";
+valido = false;
+
+}
+
+}
+
+// Se tudo estiver válido
+
+if (valido) {
+
+alert("Denúncia enviada com sucesso!");
+
+form.reset();
+
+}
+
+});
+
+// Mostra o nome da imagem anexada
+const inputImagem = document.getElementById("imagem");
+const uploadBox = document.querySelector(".upload-box");
+
+inputImagem.addEventListener("change", function() {
+
+if (this.files.length > 0) {
+
+uploadBox.textContent =
+"Imagem selecionada: " + this.files[0].name;
+
+}
+
+});
+</script>
+	</body>
+
+</html>
